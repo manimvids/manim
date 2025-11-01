@@ -1,0 +1,7 @@
+file 'C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/media/videos/module1_intro/1080p60/IntroScene.mp4'
+file 'C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/media/videos/module1_intro/1080p60/WhatIsQuality.mp4'
+file 'C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/media/videos/module1_intro/1080p60/ProcessImprovement.mp4'
+file 'C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/media/videos/module1_intro/1080p60/SixSigmaPrinciples.mp4'
+file 'C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/media/videos/module1_intro/1080p60/SixSigmaRoles.mp4'
+file 'C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/media/videos/module1_intro/1080p60/DMAICFramework.mp4'
+file 'C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/media/videos/module1_intro/1080p60/ClosingScene.mp4'

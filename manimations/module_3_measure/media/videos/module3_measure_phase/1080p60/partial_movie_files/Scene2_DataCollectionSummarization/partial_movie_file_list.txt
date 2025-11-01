@@ -1,0 +1,9 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/3180603658_3877907558_2896672844.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/1854636345_2714551727_2753595380.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/1854636345_2738812591_802413559.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/1854636345_2738812591_3462646679.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/1854636345_2799341743_1993816195.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/1854636345_2950721455_942375647.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/1854636345_2738812591_650392797.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene2_DataCollectionSummarization/1854636345_1862885942_3538932308.mp4'

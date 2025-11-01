@@ -1,0 +1,12 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/3180603658_2775816961_2125069450.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_2925739049_2946429697.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_2714551727_2267266517.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_1711968993_3425030715.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_2799341743_3628391256.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_2685305603_1216385174.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_3211240111_796451838.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_549599041_1264399192.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_2799341743_1783587063.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_1117750451_21116736.mp4'
+file 'file:C:/Users/victo/OneDrive/Desktop/uptop videos/manimations/module_3_measure/media/videos/module3_measure_phase/1080p60/partial_movie_files/Scene3_SamplingTechniques/1854636345_1862885942_4118762206.mp4'
